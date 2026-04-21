@@ -1,0 +1,68 @@
+.services {
+    padding: 80px 40px;
+}
+
+.services-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.services-title {
+    font-size: 28px;
+    line-height:1.4;
+}
+
+.services-link {
+    color: orange;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.services-list {
+    display: flex;
+    gap: 20px;
+}
+
+.service-card {
+    background: #ffffff;
+    padding: 24px;
+    border-radius: 20px;
+    width: 220px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba (0,0,0,0.05);
+}
+
+.service-icon {
+    font-size: 36px;
+    margin-bottom: 16px;
+}
+
+.sevice-title {
+    margin-bottom: 8px;
+}
+
+.service-sub {
+    color: gray;
+    font-size: 14px;
+}
+
+
+@media (max-width: 768px) {
+    .services-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .services-list {
+        flex-direction: column;
+        align-items: canter;
+    }
+
+    .service-card {
+        width: 100%;
+        max-width: 300px;
+    }
+}

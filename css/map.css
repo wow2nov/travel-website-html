@@ -1,0 +1,8 @@
+/* map section */
+.map {
+    height: 400px;
+  
+    background-image: url('../images/map.jpg');
+    background-size: cover;
+    background-position: center;
+  }

@@ -1,0 +1,57 @@
+.package {
+    padding: 100px 0;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 32px;
+    margin-bottom: 50px;
+}
+
+.package-list {
+    display: flex;
+    gap: 24px;
+}
+
+.package-card {
+    flex: 1;
+    text-align: left;
+}
+
+.card-image {
+    height: 220px;
+    background: #ddd;
+    border-radius: 20px;
+    position: relative;
+}
+
+.price {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: white;
+    padding: 8px 14px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.card-info {
+    margin-top: 15px;
+}
+
+.card-meta {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.stars {
+    color: orange;
+}
+
+@media (max-width: 768px) {
+    .package-list {
+        flex-direction: column;
+    }
+}

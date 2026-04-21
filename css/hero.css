@@ -1,0 +1,26 @@
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 40px;
+}
+
+.hero-text {
+    max-width: 500px;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero-image {
+    position: relative;
+}
+
+.circle {
+    width: 250px;
+    height: 250px;
+    background: orange;
+    border-radius: 50%;
+}

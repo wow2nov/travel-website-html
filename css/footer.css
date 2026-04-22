@@ -13,3 +13,16 @@
     text-decoration: none;
     color: #333;
 }
+
+@media (max-width: 768px) {
+    
+    .subscribe-form {
+        flex-direction: column;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+}

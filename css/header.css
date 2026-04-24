@@ -85,3 +85,94 @@
 .nav a.active::after {
     width: 100%;
 }
+
+.menu-dots {
+    display: grid;
+    grid-template-columns: repeat(2, 6px);
+    gap: 6px;
+    cursor: pointer;
+  }
+  
+  .menu-dots span {
+    width: 6px;
+    height: 6px;
+    background: #1e1e1e;
+    border-radius: 50%;
+  }
+
+  @media (max-width: 768px) {
+
+    
+    .header {
+      
+      justify-content: space-between;
+      padding: 20px;
+    }
+  
+    .nav {
+      display: none; /* ซ่อนเมนู */
+    }
+
+    .hero {
+        padding: 120px 20px 80px;
+        text-align: center;
+      }
+    
+      .hero-content {
+        flex-direction: column;
+        gap: 40px;
+      }
+    
+      .hero-text h1 {
+        font-size: 36px;
+      }
+    
+      .hero-text p {
+        font-size: 14px;
+      }
+      .circle-img {
+        width: 250px;
+        height: 250px;
+      }
+    
+      .hero-card {
+        left: -40px;
+        bottom: 40px;
+      }
+    
+      .card-img {
+        width: 100px;
+        height: 130px;
+      }
+    
+      .search-wrapper {
+        margin: -40px 20px 0;
+      }
+    
+      .search-box {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+        padding: 20px;
+      }
+    
+      .search-items {
+        flex-direction: column;
+      }
+    
+      .item {
+        padding: 10px 0;
+      }
+    
+      /* ลบเส้นแบ่งแนวตั้ง */
+      .search-items .item:not(:last-child)::after {
+        display: none;
+      }
+    
+      .button-primary {
+        width: 100%;
+        text-align: center;
+      }
+
+    
+  }

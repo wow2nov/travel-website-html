@@ -1,16 +1,17 @@
 .package {
-    padding: 100px 0;
     text-align: center;
+    padding: 20px 0;
 }
 
 .section-title {
-    font-size: 32px;
-    margin-bottom: 50px;
+    font-size: 36px;
+    font-weight:700;
+    margin-bottom: 150px;
 }
 
 .package-list {
     display: flex;
-    gap: 24px;
+    gap: 30px;
 }
 
 .package-card {
@@ -18,11 +19,18 @@
     text-align: left;
 }
 
+.package-card:nth-child(2) {
+    transform: translateY(-60px);
+}
+
 .card-image {
-    height: 220px;
-    background: #ddd;
+    height: 380px;
+    background: #959494af;
     border-radius: 20px;
     position: relative;
+    color: white;
+    overflow: hidden;
+   
 }
 
 
@@ -30,25 +38,59 @@
     position: absolute;
     top: 15px;
     right: 15px;
-    background: white;
-    padding: 8px 14px;
-    border-radius: 10px;
-    font-weight: bold;
+    background: #d7d6d6(255, 255, 255, 0.132);
+    backdrop-filter: blur(5px);
+
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-weight: 600;
 }
+
 
 .card-info {
     margin-top: 15px;
+    
 }
+
+.card-info h3 {
+    margin-bottom: 6px;
+}
+
+.location {
+    display: flex;
+    align-self: center;
+    gap: 9px;
+}
+
+.location img {
+    margin-top: 5px;
+    width: 14px;
+    height: 16px;
+}
+
+.location h3 {
+    font-size: 16px;
+    font-weight: 600;
+  }
+
 
 .card-meta {
     display: flex;
     justify-content: space-between;
-    margin-top: 8px;
+    align-items: center;
     font-size: 14px;
+    color: #919090 ;
+    
 }
 
+.duration {
+    margin-left: 24px;
+    margin-bottom: 10px;
+  }
+
 .stars {
-    color: orange;
+    
+    color: #FE5B3E;
 }
 
 @media (max-width: 768px) {

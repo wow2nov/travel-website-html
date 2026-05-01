@@ -1,4 +1,4 @@
-/* map section */
+
 .map {
     text-align: center;
     padding: 30px 0;
@@ -6,15 +6,37 @@
 
 .map-title {
     font-size: 40px;
-    font-weight: 300;
-    
+    font-weight: 300; 
 }
 
 .map img {
     margin-top: 80px;
-    /* height: 743px; */
     width: 100%;
     height: auto;
     padding-left: 100px;
     padding-right: 100px;
+}
+
+
+@media (max-width: 768px) {
+
+    .map-title {
+        font-size: 24px;
+        font-weight: 700;
+        margin-top: 20px;
+        margin-bottom: 30px;
+    }
+
+    .map {
+        padding: 0; 
+      }
+    
+      .map img {
+        width: 100%;
+        height: auto;
+        transform: scale(1.7);
+        transform-origin: center;
+      }
+    
+   
 }

@@ -12,6 +12,7 @@
 .services-title {
   font-size: 32px;
   line-height: 1.4;
+  max-width: 380px; 
 }
 
 .services-link {
@@ -32,23 +33,19 @@
   border-radius: 20px;
   text-align: center;
   box-shadow: 0 15px 40px rgba(0, 0, 0, 0.05);
-
 }
 
 .icon-box {
-
-    background: #fe5b3e1a;
-    border-radius: 15px;
-    font-size: 24px;
-    width: fit-content;
-    margin-bottom: 20px;
-    margin-left: auto;
-    margin-right: auto;
-    padding: 20px;
-    line-height: 0px;
-
+  background: #fe5b3e1a;
+  border-radius: 15px;
+  font-size: 24px;
+  width: fit-content;
+  margin-bottom: 20px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 20px;
+  line-height: 0px;
 }
-
 
 .service-card h3 {
   margin-bottom: 8px;
@@ -59,14 +56,47 @@
   font-size: 14px;
 }
 
+
+
 @media (max-width: 768px) {
+  .services {
+    padding-bottom: 80px;
+  }
+
   .services-header {
-    flex-direction: column;
+    flex-direction: row;
+    display: flex;
     align-items: flex-start;
+    justify-content: space-between;
+    margin-top: 200px;
     gap: 16px;
+  }
+
+  .services-link {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 30px; 
+    align-self: flex-end; 
+    white-space: nowrap;
+  }
+
+  .services-title {
+    font-size: 24px;
+    width: 200px; 
+    
   }
 
   .services-list {
     flex-direction: column;
+    margin-top: 30px;
+
   }
+
+  .hide-on-large-device {
+    display: none;
+  }
+
 }
+
+

@@ -1,18 +1,78 @@
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-    font-family: 'Poppins', sans-serif;
-    color: #1e1e1e;
-    margin:0;
+  font-family: "Poppins", sans-serif;
+  color: #1e1e1e;
+  line-height: 1.6;
 }
 
 .container {
-    max-width: 1200px;
-    margin: 0 auto;
+  width: 100%;
+  padding: 0 20px;
+}
+
+.app-bg {
+  position: relative;
+  z-index: 1;
+}
+
+.app-bg::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  min-height: 900px;
+
+  background:
+    linear-gradient(
+      to right,
+      rgba(242, 238, 238, 0.85) 50%,
+      rgba(255, 255, 255, 1) 100%
+    ),
+    url("../photo/background.png");
+
+  background-size: cover;
+  background-position: 25% center;
+  background-repeat: no-repeat;
+  z-index: -1;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+@media (max-width: 768px) {
+  .hide-on-sm-device {
+    display: none;
+  }
+  .app-bg::before {
+    height: 994px;
+  }
+
+  .container {
     padding: 0 20px;
-    background: transparent
+  }
+}
+
+@media (min-width: 769px) {
+  .hide-on-lg-device {
+    display: none;
+  }
+
+  .container {
+    padding-left: 250px;
+    padding-right: 250px;
+  }
 }

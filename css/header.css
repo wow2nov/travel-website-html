@@ -1,178 +1,110 @@
 .header {
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-    padding: 30px 0px;
-    border-bottom: 1px solid #eee;
+  align-items: center;
+  padding: 30px 0px;
+  font-size: 18px;
 
-
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-
-    background: transparent;
-    z-index: 20;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  justify-content: space-between;
+  background: transparent;
+  z-index: 20;
 }
 
 .header-inner {
-    display: flex;
-    align-items: center;
-    justify-content: space-evenly;
-    height: 80px;
-    background: transparent
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+
+  height: 40px;
+  background: transparent;
 }
 
+.header-right {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
 
 .logo {
-    font-weight: 700;
-    font-size: 28px;
+  font-weight: 700;
+  font-size: 28px;
+  font-family: Baloo Bhai 2;
 }
 
-.logo .dot {
-    color: #ff7a00;
+.logo span {
+  color: #ff7a00;
 }
 
 .button-primary {
-    background: linear-gradient(to bottom, #FE5B3E, #FE7B49);
-    color: white;
-    padding: 12px 22px;
-    border: none;
-    border-radius: 12px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: 0.3s;
+  background: linear-gradient(to bottom, #fe5b3e, #fe7b49);
+  color: white;
+  height: 64px;
+  width: 175px;
+  border: none;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
 }
-
 
 .nav {
-    display: flex;
-    gap: 40px;
+  display: flex;
+  gap: 40px;
 }
 
-
-.nav a {
-    text-decoration: none;
-    position: relative;
-    font-weight: 500;
-    color: #999;
-    transition: all 0.3s ease;
+.nav {
+  text-decoration: none;
+  position: relative;
+  font-weight: 500;
+  transition: all 0.3s ease;
 }
 
-.nav a::after {
-    content: "";
-    position: absolute;
-    left:0;
-    bottom: -6px;
-    width: 0%;
-    height: 2px;
-    background: #ff7a00;
-    transition: width 0.3s ease;
+.nav-active {
+  color: #1e1e1e;
+  border-bottom: solid 2px #FF6525;
 }
 
-.nav a:hover {
-    color:#1e1e1e;
-}
-
-.nav a:hover::after {
-    width: 100%;
-}
-
-.nav a.active {
-    color: #1e1e1e;
-}
-
-.nav a.active::after {
-    width: 100%;
-}
 
 .menu-dots {
+  display: none;
+  padding: 3px; line-height: 0px;
+}
+
+
+
+@media (max-width: 768px) {
+  .header-inner {
+    justify-content: space-between;
+    padding: 0 30px;
+  }
+
+  .nav {
+    display: none;
+  }
+
+ .header-right .button-primary {
+    display: none ; 
+  }
+
+  .menu-dots {
     display: grid;
-    grid-template-columns: repeat(2, 6px);
-    gap: 6px;
-    cursor: pointer;
-  }
-  
-  .menu-dots span {
-    width: 6px;
-    height: 6px;
-    background: #1e1e1e;
-    border-radius: 50%;
   }
 
-  @media (max-width: 768px) {
 
-    
-    .header {
-      
-      justify-content: space-between;
-      padding: 20px;
-    }
-  
-    .nav {
-      display: none; /* ซ่อนเมนู */
-    }
-
-    .hero {
-        padding: 120px 20px 80px;
-        text-align: center;
-      }
-    
-      .hero-content {
-        flex-direction: column;
-        gap: 40px;
-      }
-    
-      .hero-text h1 {
-        font-size: 36px;
-      }
-    
-      .hero-text p {
-        font-size: 14px;
-      }
-      .circle-img {
-        width: 250px;
-        height: 250px;
-      }
-    
-      .hero-card {
-        left: -40px;
-        bottom: 40px;
-      }
-    
-      .card-img {
-        width: 100px;
-        height: 130px;
-      }
-    
-      .search-wrapper {
-        margin: -40px 20px 0;
-      }
-    
-      .search-box {
-        flex-direction: column;
-        align-items: stretch;
-        gap: 20px;
-        padding: 20px;
-      }
-    
-      .search-items {
-        flex-direction: column;
-      }
-    
-      .item {
-        padding: 10px 0;
-      }
-    
-      /* ลบเส้นแบ่งแนวตั้ง */
-      .search-items .item:not(:last-child)::after {
-        display: none;
-      }
-    
-      .button-primary {
-        width: 100%;
-        text-align: center;
-      }
-
-    
+}
+@media (max-width: 480px) {
+  .logo {
+    font-size: 22px;
   }
+
+  .nav {
+    width: 100%;
+    right: 0;
+  }
+
+ 
+}
